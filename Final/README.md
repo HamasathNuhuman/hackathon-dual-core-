@@ -1,3 +1,27 @@
+Team name        : DualCore
+
+Member names      :MNF.Hamasath , N.Dharsha
+
+GitHub usernames  : HamasathNuhuman, shadharu814(Dharsha Namasivayam)
+
+Selected Problem Statement
+ID & Track 04 | PS-05 | Healthcare :- Reducing Hospital Waiting Times
+
+Project Title
+CareFlow – Intelligent Hospital Queue and Patient Flow Management System
+
+Problem Statement
+Hospitals often experience long patient waiting times due to inefficient queue management, uneven distribution of patients among doctors, and difficulties in identifying department congestion. Patients may wait longer when queues are not properly organized according to urgency, doctor availability, and workload. The lack of accurate waiting-time information and real-time visibility into patient flow can also make it difficult for hospital staff to manage resources efficiently and provide patients with a clear understanding of their waiting progress.
+
+Proposed Solution
+CareFlow is an intelligent hospital queue and patient flow management system designed to address these challenges by improving how patients are registered, prioritized, assigned, and monitored throughout their hospital visit. The system generates queue numbers during patient registration and supports staff-assisted triage, allowing authorized staff to assign patient urgency and manage queues according to priority and arrival time. By monitoring doctor availability and workload, CareFlow supports more balanced patient allocation among eligible doctors. It also uses machine learning to estimate patient waiting times based on queue conditions and other relevant factors, while monitoring department congestion through queue and workload information. Patients can track their queue status and estimated waiting time, while hospital staff can use the dashboard to monitor patient flow, identify delays, and make informed operational decisions. Together, these functionalities help improve queue organization, provide better visibility into waiting times, and support more efficient use of hospital resources, contributing to the goal of reducing avoidable hospital waiting times.
+
+Public GitHub repository link  :https://github.com/HamasathNuhuman/hackathon-dual-core-.git
+Final GitHub commit ID         :84b1db9
+
+
+
+
 # SmartCare AI — Intelligent Hospital Queue Optimization & Clinical Flow Platform
 
 **Tagline:** *Less Waiting. Smarter Care. Calmer Visits.*  
